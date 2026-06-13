@@ -1,0 +1,7 @@
+# Clean URLs → canonical .html (Cloudflare Pages serves .html automatically,
+# these just normalize any hand-typed extension-less paths).
+/home            /index.html      301
+/reviews         /testimonials.html  301
+
+# Legacy in-page anchor (contact form moved to its own page)
+/index.html#contact   /contact.html   301
